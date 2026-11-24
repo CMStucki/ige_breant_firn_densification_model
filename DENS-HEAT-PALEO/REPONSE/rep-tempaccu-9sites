@@ -1,0 +1,342 @@
+'Vostok temperature$'                                      titre du dessin
+'RESU/vostok_inp_temp_test.r'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Vostok accumulation$'                                     titre du dessin
+'INPUT-AICC-2012/vostok_AICC_2012_inso.r'                  fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC temperature$'                                         titre du dessin
+'RESU/dome_c_inp_temp_test.r'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC accumulation$'                                        titre du dessin
+'INPUT-AICC-2012/dome_c_AICC_2012_inso.r'                  fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML temperature$'                                        titre du dessin
+'RESU/edml_inp_temp_test.r'                                fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML accumulation$'                                       titre du dessin
+'INPUT-AICC-2012/edml_AICC_2012_inso.r'                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Talos temperature$'                                       titre du dessin
+'RESU/talos_inp_temp_test.r'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Talos accumulation$'                                      titre du dessin
+'INPUT-AICC-2012/taldice_AICC_2012_inso.r'                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Berkner temperature$'                                     titre du dessin
+'RESU/bkn_inp_temp_test.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Berkner accumulation$'                                    titre du dessin
+'INPUT-AICC-2012/berkner_6col_noinso.r'                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'GISP2 temperature$'                                       titre du dessin
+'RESU/gisp2_inp_temp_test.r'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'GISP2 accumulation$'                                      titre du dessin
+'INPUT-AICC-2012/gisp2_6col_noinso.r'                      fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'N-GRIP temperature$'                                      titre du dessin
+'RESU/ngr_inp_temp_test.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'N-GRIP accumulation$'                                     titre du dessin
+'INPUT-AICC-2012/ngrip_AICC_2012_inso.r'                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'NEEM temperature$'                                        titre du dessin
+'RESU/neem_inp_temp_test.r'                                fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'NEEM accumulation$'                                       titre du dessin
+'INPUT-AICC-2012/neem_6col_noinso.r'                       fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'WAIS temperature$'                                        titre du dessin
+'RESU/wais_inp_temp_test.r'                                fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'WAIS accumulation$'                                       titre du dessin
+'INPUT-AICC-2012/wais_6col_dust.r'                         fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Accumulation (cm w eq / yr)$'                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 0                                                         autre dessin

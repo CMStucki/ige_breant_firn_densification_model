@@ -1,0 +1,65 @@
+'EDC Inso test $'                                          titre du dessin
+'INPUT-AICC-2023/dome_c_AICC_2023_inso.r'                  fichier de donnees
+   -1                                                      nombre de donnees
+ 2             6                                           numeros colonnes X,Y
+ 0.        800000.                                         min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 330.          420.                                        min,max axe X
+ 2                                                         type axe Y
+ 50.                                                       intervalle axe X
+ 4                                                         ticks axe X
+'Inso input/output$'                                       legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC TAC test $'                                           titre du dessin
+'RESU/dome_c_cod_thresh.txt'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 7             5                                           numeros colonnes X,Y
+ 0.        800000.                                         min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.084          0.095                                      min,max axe X
+ 2                                                         type axe Y
+ 0.005                                                     intervalle axe X
+ 4                                                         ticks axe X
+'TAC (cm3/g)$'                                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'TAC comp Raynaud et al., CP, 2024$'                       titre du dessin
+'RESU/dome_c_cod_thresh.txt'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 7             5                                           numeros colonnes X,Y
+ 0.        410000.                                         min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.082          0.100                                      min,max axe X
+ 2                                                         type axe Y
+ 0.005                                                     intervalle axe X
+ 4                                                         ticks axe X
+'TAC (cm3/g)$'                                             legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'INPUT-AICC-2023/tac-raynaud.txt'                          fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+10                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 0                                                         autre dessin

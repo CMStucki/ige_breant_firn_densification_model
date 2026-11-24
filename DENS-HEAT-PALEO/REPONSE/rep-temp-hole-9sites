@@ -1,0 +1,211 @@
+'Vostok ice temperature$'                                  titre du dessin
+'DATA-TEMPER/temper-vos'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -60.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       4000.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU/vostok_temp_ice.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC ice temperature$'                                     titre du dessin
+'DATA-TEMPER/temper-edc'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -60.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       3500.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU/dome_c_temp_ice.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML ice temperature$'                                    titre du dessin
+'DATA-TEMPER/temper-edml'                                  fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -50.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       3000.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU/edml_temp_ice.r'                                     fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Talos ice temperature$'                                   titre du dessin
+'RESU/talos_temp_ice.r'                                    fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -45.0       -10.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       1700.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Berkner ice temperature$'                                 titre du dessin
+'RESU/bkn_temp_ice.r'                                      fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -30.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       1000.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'GISP2 ice temperature$'                                   titre du dessin
+'DATA-TEMPER/temper-GISP2'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -40.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       3500.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU/gisp2_temp_ice.r'                                    fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'North GRIP ice temperature$'                              titre du dessin
+'DATA-TEMPER/temper-NGRIP'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -40.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       3500.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU/ngr_temp_ice.r'                                      fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'NEEM ice temperature$'                                    titre du dessin
+'RESU/neem_temp_ice.r'                                     fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -30.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       2500.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'WAIS ice temperature$'                                    titre du dessin
+'RESU/wais_temp_ice.r'                                     fichier de donnees
+   -1                                                      nombre de donnees
+ 2             1                                           numeros colonnes X,Y
+ -30.0         0.00                                        min,max axe Y
+ 2                                                         type axe X
+ 10.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Temperature (C)$'                                         legende axe Y
+ 0.00       3300.00                                        min,max axe X
+ 2                                                         type axe Y
+ 500.0                                                     intervalle axe X
+ 4                                                         nombre ticks axe Y
+'Depth (m)$'                                               legende axe X
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 0                                                         autre dessin

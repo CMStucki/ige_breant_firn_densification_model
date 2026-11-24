@@ -1,0 +1,193 @@
+'EGRIP (-32.3, 10cm)$'                                     titre du dessin
+'../DATA-DENS/egrip_2017_field_data.d'                     fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0.00        95.00                                         min,max axe X
+ 2                                                         type axe X
+ 50.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.30          0.93                                        min,max axe Y
+ 2                                                         type axe Y
+ 0.1                                                       intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'Density (g/cm3)$'                                         legende axe Y
+ 2                                                         ligne ou nuage
+10                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'../DATA-DENS-FIT/dens_egrip_sune.txt'                     fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-GOUJON/egrip_dens_final.r'                           fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-NOTHRESH/egrip_dens_final.r'                    fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/egrip_dens_final.r'                             fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/egrip_dens_final.r'                           fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Lock-In (-53C, 3.6cm)$'                                   titre du dessin
+'../DATA-DENS/lockin_field_data.d'                         fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0.00        120.00                                        min,max axe X
+ 2                                                         type axe X
+ 50.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.30          0.93                                        min,max axe Y
+ 2                                                         type axe Y
+ 0.1                                                       intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'Density (g/cm3)$'                                         legende axe Y
+ 2                                                         ligne ou nuage
+10                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'../DATA-DENS/lockin_pycno_data.d'                         fichier de donnees
+ -1                                                        nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 10                                                        couleur
+ 4                                                         type ligne/nuage
+ 1                                                         autre courbe
+'../DATA-DENS/lockin_awi_smoothed_data.d'                  fichier de donnees
+ -1                                                        nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 10                                                        couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'../DATA-DENS-FIT/dens_lockin_fit.txt'                     fichier de donnees
+ -1                                                        nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-GOUJON/lockin_dens_final.r'                          fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-NOTHRESH/lockin_dens_final.r'                   fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/lockin_dens_final.r'                            fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/lockin_dens_final.r'                          fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Little Dome C (-55C, 2.2cm)$'                             titre du dessin
+'../DATA-DENS/ldc_data.d'                                  fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0.00        120.00                                        min,max axe X
+ 2                                                         type axe X
+ 50.0                                                      intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.30          0.93                                        min,max axe Y
+ 2                                                         type axe Y
+ 0.1                                                       intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'Density (g/cm3)$'                                         legende axe Y
+ 2                                                         ligne ou nuage
+10                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'../DATA-DENS-FIT/dens_ldc_fit.txt'                        fichier de donnees
+ -1                                                        nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-GOUJON/ldc_dens_final.r'                             fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-NOTHRESH/ldc_dens_final.r'                      fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/ldc_dens_final.r'                               fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/ldc_dens_final.r'                             fichier de donnees
+  -1                                                       nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 0                                                         autre dessin

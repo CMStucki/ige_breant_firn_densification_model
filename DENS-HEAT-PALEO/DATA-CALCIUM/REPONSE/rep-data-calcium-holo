@@ -1,0 +1,92 @@
+'EDC Ca++$'                                                 titre du dessin
+'EDC_chem_fluxes_ca.d'                                      fichier de donnees
+  -1                                                        nombre de donnees
+ 2             3                                            numeros colonnes X,Y
+ 0.00        15.00                                          min,max axe X
+ 2                                                          type axe X
+ 5.00                                                       intervalle axe X
+ 4                                                          nombre ticks axe X
+'Age (kyr BP)$'                                             legende axe X
+ 0.00         5.00                                          min,max axe Y
+ 2                                                          type axe Y
+ 1.00                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'Ca++ (ng/g)$'                                              legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'EDML Ca++$'                                                titre du dessin
+'EDML_chem_fluxes_ca.d'                                     fichier de donnees
+  -1                                                        nombre de donnees
+ 2             3                                            numeros colonnes X,Y
+ 0.00        15.00                                          min,max axe X
+ 2                                                          type axe X
+ 5.00                                                       intervalle axe X
+ 4                                                          nombre ticks axe X
+'Age (kyr BP)$'                                             legende axe X
+ 0.00        10.00                                          min,max axe Y
+ 2                                                          type axe Y
+ 2.00                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'Ca++ (ng/g)$'                                              legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'TALDICE Ca++$'                                             titre du dessin
+'taldice2013ca-na.d'                                        fichier de donnees
+  -1                                                        nombre de donnees
+ 2             3                                            numeros colonnes X,Y
+ 0.00        15000                                          min,max axe X
+ 2                                                          type axe X
+ 5000                                                       intervalle axe X
+ 4                                                          nombre ticks axe X
+'Age (yr BP)$'                                              legende axe X
+ 0.00       30.00                                           min,max axe Y
+ 2                                                          type axe Y
+ 10.0                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'Ca++ (ng/g)$'                                              legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'taldice2013ca-na-avg.d'                                    fichier de donnees
+   -1                                                       nombre de donnees
+ 2             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 1                                                          ligne ou nuage
+10                                                          couleur
+ 1                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'NGRIP Ca++$'                                               titre du dessin
+'gicc05-calcium-20yr.d'                                     fichier de donnees
+  -1                                                        nombre de donnees
+ 2             4                                            numeros colonnes X,Y
+ 10000       15000                                          min,max axe X
+ 2                                                          type axe X
+ 5000                                                       intervalle axe X
+ 4                                                          nombre ticks axe X
+'Age (yr BP)$'                                              legende axe X
+ 0.00      200.00                                           min,max axe Y
+ 2                                                          type axe Y
+ 50.                                                        intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'Ca++ (ng/g)$'                                              legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'gicc05-calcium-20yr-2014.d'                                fichier de donnees
+   -1                                                       nombre de donnees
+ 2             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 1                                                          ligne ou nuage
+10                                                          couleur
+ 3                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 0                                                          autre dessin

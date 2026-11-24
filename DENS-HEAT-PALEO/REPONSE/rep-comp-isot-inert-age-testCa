@@ -1,0 +1,301 @@
+'Vostok del-15N of N2$'                                    titre du dessin
+'RESU-GOUJON/vostok_isot_inert.r'                          fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0             30000                                       min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.35          0.65                                        min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe X
+ 4                                                         ticks axe X
+'del-15N of N2$'                                           legende axe Y
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/vostok_isot_inert.r'                          fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-THRESH/vostok_isot_inert.r'                     fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/vostok_isot_inert.r'                            fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC del-15N of N2$'                                       titre du dessin
+'RESU-GOUJON/dome_c_isot_inert.r'                          fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0             30000                                       min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.40          0.60                                        min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe X
+ 4                                                         ticks axe X
+'del-15N of N2$'                                           legende axe Y
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/dome_c_isot_inert.r'                          fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-THRESH/dome_c_isot_inert.r'                     fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/dome_c_isot_inert.r'                            fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML del-15N of N2$'                                      titre du dessin
+'RESU-GOUJON/edml_isot_inert.r'                            fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0             30000                                       min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.35          0.5                                         min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe X
+ 4                                                         ticks axe X
+'del-15N of N2$'                                           legende axe Y
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/edml_isot_inert.r'                            fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-THRESH/edml_isot_inert.r'                       fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/edml_isot_inert.r'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Talos del-15N of N2$'                                     titre du dessin
+'RESU-GOUJON/talos_isot_inert.r'                           fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0             30000                                       min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.30          0.45                                        min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe X
+ 4                                                         ticks axe X
+'del-15N of N2$'                                           legende axe Y
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/talos_isot_inert.r'                           fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-THRESH/talos_isot_inert.r'                      fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/talos_isot_inert.r'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Berkner del-15N of N2$'                                   titre du dessin
+'RESU-GOUJON/bkn_isot_inert.r'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0             30000                                       min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ .15           .35                                         min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe X
+ 4                                                         ticks axe X
+'del-15N of N2$'                                           legende axe Y
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/bkn_isot_inert.r'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-THRESH/bkn_isot_inert.r'                        fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/bkn_isot_inert.r'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'North GRIP del-15N of N2$'                                titre du dessin
+'RESU-GOUJON/ngr_isot_inert.r'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0             30000                                       min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.25          0.6                                         min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe X
+ 4                                                         ticks axe X
+'del-15N of N2$'                                           legende axe Y
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/ngr_isot_inert.r'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-THRESH/ngr_isot_inert.r'                        fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/ngr_isot_inert.r'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'WAIS del-15N of N2$'                                      titre du dessin
+'RESU-GOUJON/wais_isot_inert.r'                            fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0             30000                                       min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Age (yr)$'                                                legende axe X
+ 0.25          0.45                                        min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe X
+ 4                                                         ticks axe X
+'del-15N of N2$'                                           legende axe Y
+ 1                                                         ligne ou nuage
+ 9                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-NODUST/wais_isot_inert.r'                            fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 5                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST-THRESH/wais_isot_inert.r'                       fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'RESU-DUST/wais_isot_inert.r'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 15            4                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 2                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 0                                                         autre dessin

@@ -1,0 +1,618 @@
+'Vostok del-15N of N2$'                                    titre du dessin
+'RESU/vostok_isot_inert.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0.00        3500.00                                       min,max axe X 
+ 2                                                         type axe X
+ 500.00                                                    intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.30       0.70                                           min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'del-15N (permil)$'                                        legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/ncdc_vos_Bender_O2-N2_isotope_data_avg.d'       fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 4                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/ncdc_vos_Bender_O2-N2_isotope_data_avg.d'       fichier de donnees
+   -1                                                      nombre de donnees
+ 2             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 4                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/caillon-15N-vostok.d'                           fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 8                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/caillon-15N-vostok.d'                           fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Vostok del-15N of N2$ zoom'                               titre du dessin
+'RESU/vostok_isot_inert.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 2500.00    3400.00                                        min,max axe X
+ 2                                                         type axe X
+ 200.00                                                    intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.30       0.70                                           min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'del-15N (permil)$'                                        legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/ncdc_vos_Bender_O2-N2_isotope_data_avg.d'       fichier de donnees
+   -1                                                      nombre de donnees
+ 2             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 4                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/ncdc_vos_Bender_O2-N2_isotope_data_avg.d'       fichier de donnees
+   -1                                                      nombre de donnees
+ 2             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 4                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/caillon-15N-vostok.d'                           fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 8                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/caillon-15N-vostok.d'                           fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC del-15N of N2$'                                       titre du dessin
+'RESU/dome_c_isot_inert.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0.00         3500.00                                      min,max axe X
+ 2                                                         type axe X
+ 500.00                                                    intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.35       0.65                                           min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'del-15N (permil)$'                                        legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_d15N_gaby_EDC_15N.d'                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 8                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_d15N_gaby_EDC_15N.d'                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edc-15n.d'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 4                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edc-15n.d'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 4                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC del-15N of N2$'                                       titre du dessin
+'RESU/dome_c_isot_inert.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 1500.00    2800.00                                        min,max axe X
+ 2                                                         type axe X
+ 200.00                                                    intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.35       0.65                                           min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'del-15N (permil)$'                                        legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_d15N_gaby_EDC_15N.d'                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 8                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_d15N_gaby_EDC_15N.d'                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edc-15n.d'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 4                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edc-15n.d'                               fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 4                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML del-15N of N2$'                                      titre du dessin
+'RESU/edml_isot_inert.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 0.00         2500.00                                      min,max axe X
+ 2                                                         type axe X
+ 500.00                                                    intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.30       0.55                                           min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'del-15N (permil)$'                                        legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_EDML_15N.d'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 8                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_EDML_15N.d'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edml-15n.d'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 4                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edml-15n.d'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 4                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML del-15N of N2$ zoom'                                 titre du dessin
+'RESU/edml_isot_inert.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             4                                           numeros colonnes X,Y
+ 500.00     1500.00                                        min,max axe X
+ 2                                                         type axe X
+ 250.00                                                    intervalle axe X
+ 4                                                         nombre ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0.30       0.55                                           min,max axe Y
+ 2                                                         type axe Y
+ 0.05                                                      intervalle axe Y
+ 4                                                         nombre ticks axe Y
+'del-15N (permil)$'                                        legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_EDML_15N.d'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 8                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/Amaelle_EDML_15N.d'                             fichier de donnees
+   -1                                                      nombre de donnees
+ 1             2                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 8                                                         couleur
+ 3                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edml-15n.d'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 2                                                         ligne ou nuage
+ 4                                                         couleur
+ 2                                                         type ligne/nuage
+ 1                                                         autre courbe
+'DATA-ISOT/capron-edml-15n.d'                              fichier de donnees
+   -1                                                      nombre de donnees
+ 1             3                                           numeros colonnes X,Y
+ 0                                                         nouveaux axes
+ 1                                                         ligne ou nuage
+ 4                                                         couleur
+ 3                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Talos del-15N$'                                            titre du dessin
+'RESU/talos_isot_inert.r'                                   fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0.00   1700.00                                             min,max axe X
+ 2                                                          type axe X
+ 200.00                                                     intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+ 0.30       0.55                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.05                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'del-15N (permil)$'                                         legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/capron-talos-15n.d'                              fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/capron-talos-15n.d'                              fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 1                                                          ligne ou nuage
+ 8                                                          couleur
+ 3                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'Talos del-15N-zoom$'                                       titre du dessin
+'RESU/talos_isot_inert.r'                                   fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 500.00     900.00                                          min,max axe X
+ 2                                                          type axe X
+ 100.00                                                     intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+ 0.30       0.55                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.05                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'del-15N (permil)$'                                         legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/capron-talos-15n.d'                              fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/capron-talos-15n.d'                              fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 1                                                          ligne ou nuage
+ 8                                                          couleur
+ 3                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'Berkner del-15N of N2$'                                    titre du dessin
+'RESU/bkn_isot_inert.r'                                     fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0.00    1000.00                                            min,max axe X
+ 2                                                          type axe X
+ 200.00                                                     intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+ 0.15       0.40                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.05                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'del-15N (permil)$'                                         legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/capron-bkn-15n.d'                                fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/capron-bkn-15n.d'                                fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 1                                                          ligne ou nuage
+ 8                                                          couleur
+ 3                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'GISP2 del-15N of N2$'                                      titre du dessin
+'RESU/gisp2_isot_inert.r'                                   fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0.00      3000.00                                          min,max axe X
+ 2                                                          type axe X
+ 500.00                                                     intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+ 0.20       0.70                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.05                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'del-15N (permil)$'                                         legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/gisp2-ar-n2-15N-40Ar-mean.r'                     fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/gisp2-ch4-d15n-85ka.r'                           fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 4                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/gisp2-ch4-d15n-85ka.r'                           fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 4                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/gisp2-inert-gas-15Nmean.r'                       fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 9                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/gisp2_severinghaus_1999_15Nmean.r'               fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 2                                                          couleur
+ 2                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'GISP2 del-15N excess$'                                     titre du dessin
+'RESU/gisp2_isot_inert.r'                                   fichier de donnees
+   -1                                                       nombre de donnees
+ 1            10                                            numeros colonnes X,Y
+ 0.00    2500.00                                            min,max axe X
+ 2                                                          type axe X
+ 500.00                                                     intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+-0.04       0.06                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.01                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'spheres depth (m)$'                                        legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/gisp2-ar-n2-15N-40Ar-mean-excess.r'              fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/gisp2_severinghaus_1999_15Nexcess.r'             fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 2                                                          couleur
+ 2                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'North GRIP del-15N$'                                       titre du dessin
+'RESU/ngr_isot_inert.r'                                     fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0.00   3200.00                                             min,max axe X
+ 2                                                          type axe X
+ 500.00                                                     intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+ 0.25       0.65                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.05                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'del-15N (permil)$'                                         legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/Amaelle-15N-NGRIP-published.d'                   fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/Amaelle-15N-NGRIP-unpublished.d'                 fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/ngrip2006d15n-ch4-MIS3-del15n.r'                 fichier de donnees
+   -1                                                       nombre de donnees
+ 1             3                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 4                                                          couleur
+ 2                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'NEEM del-15N$'                                             titre du dessin
+'RESU/neem_isot_inert.r'                                    fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 0.00   2200.00                                             min,max axe X
+ 2                                                          type axe X
+ 400.00                                                     intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+ 0.20       0.60                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.05                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'del-15N (permil)$'                                         legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/NEEMd15NMIS3data.txt'                            fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/NEEMd15NMIS3data.txt'                            fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 1                                                          ligne ou nuage
+ 8                                                          couleur
+ 3                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 1                                                          autre dessin
+'NEEM del-15N$'                                             titre du dessin
+'RESU/neem_isot_inert.r'                                    fichier de donnees
+   -1                                                       nombre de donnees
+ 1             4                                            numeros colonnes X,Y
+ 1740.00    1830.00                                         min,max axe X
+ 2                                                          type axe X
+ 20.00                                                      intervalle axe X
+ 4                                                          nombre ticks axe X
+'Depth (m)$'                                                legende axe X
+ 0.25       0.55                                            min,max axe Y
+ 2                                                          type axe Y
+ 0.05                                                       intervalle axe Y
+ 4                                                          nombre ticks axe Y
+'del-15N (permil)$'                                         legende axe Y
+ 1                                                          ligne ou nuage
+ 1                                                          couleur
+ 1                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/NEEMd15NMIS3data.txt'                            fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 2                                                          ligne ou nuage
+ 8                                                          couleur
+ 2                                                          type ligne/nuage
+ 1                                                          autre courbe
+'DATA-ISOT/NEEMd15NMIS3data.txt'                            fichier de donnees
+   -1                                                       nombre de donnees
+ 1             2                                            numeros colonnes X,Y
+ 0                                                          nouveaux axes
+ 1                                                          ligne ou nuage
+ 8                                                          couleur
+ 3                                                          type ligne/nuage
+ 0                                                          autre courbe
+ 0                                                          autre dessin

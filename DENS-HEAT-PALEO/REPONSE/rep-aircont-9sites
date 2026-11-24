@@ -1,0 +1,342 @@
+'Vostok air content$'                                      titre du dessin
+'RESU/vostok_cod_thresh.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Vostok close-off poro.$'                                  titre du dessin
+'RESU/vostok_cod_thresh.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC air content$'                                         titre du dessin
+'RESU/dome_c_cod_thresh.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDC close-off poro.$'                                     titre du dessin
+'RESU/dome_c_cod_thresh.r'                                 fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML air content$'                                        titre du dessin
+'RESU/edml_cod_thresh.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'EDML close-off poro.$'                                    titre du dessin
+'RESU/edml_cod_thresh.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Talos air content$'                                       titre du dessin
+'RESU/talos_cod_thresh.r'                                  fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Talos close-off poro.$'                                   titre du dessin
+'RESU/talos_cod_thresh.r'                                  fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Berkner air content$'                                     titre du dessin
+'RESU/bkn_cod_thresh.r'                                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'Berkner close-off poro.$'                                 titre du dessin
+'RESU/bkn_cod_thresh.r'                                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'GISP2 air content$'                                       titre du dessin
+'RESU/gisp2_cod_thresh.r'                                  fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'GISP2 close-off poro.$'                                   titre du dessin
+'RESU/gisp2_cod_thresh.r'                                  fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'N-GRIP air content$'                                      titre du dessin
+'RESU/ngr_cod_thresh.r'                                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'N-GRIP close-off poro.$'                                  titre du dessin
+'RESU/ngr_cod_thresh.r'                                    fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'NEEM air content$'                                        titre du dessin
+'RESU/neem_cod_thresh.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'NEEM close-off poro.$'                                    titre du dessin
+'RESU/neem_cod_thresh.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'WAIS air content$'                                        titre du dessin
+'RESU/wais_cod_thresh.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             5                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Air content (cm3/g)$'                                     legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 1                                                         autre dessin
+'WAIS close-off poro.$'                                    titre du dessin
+'RESU/wais_cod_thresh.r'                                   fichier de donnees
+   -1                                                      nombre de donnees
+ 1             6                                           numeros colonnes X,Y
+ 0             0                                           min,max axe X
+ 2                                                         type axe X
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Depth (m)$'                                               legende axe X
+ 0             0                                           min,max axe Y
+ 2                                                         type axe Y
+-1                                                         intervalle axe X
+-1                                                         ticks axe X
+'Close-off porous vol. (cm3/g)$'                           legende axe Y
+ 1                                                         ligne ou nuage
+ 1                                                         couleur
+ 1                                                         type ligne/nuage
+ 0                                                         autre courbe
+ 0                                                         autre dessin
