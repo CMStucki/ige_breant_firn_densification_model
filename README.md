@@ -59,11 +59,11 @@ This repository contain scriptsto make diagnostics plots using NCAR-graphics whi
 
 The input and output files have no header to identify the different columns. A description of the different files is provided in the next section.
 
-# Description of the input and output files
+## Description of the input and output files
 
 Here is a description of the inputs and output files for paleo simulations. For steady state simulations, everything should be checked carefully, but it is very likely mostly the same structures.
 
-## Inputs
+### Inputs
 
 Header of the input file for one site
 
@@ -73,79 +73,79 @@ Depth (meters)	Age (years BP)	Temperature difference to present day (°C)	Accumu
 
 
 
-## Ouptuts
+### Ouptuts
 
 
-### dens_ini.r
+#### dens_ini.r
 
 2 columns: depth (m), initial density (g/cm^3 ?)
 
 Saved after the steady state initialisation of the density profile.
 
-### dens_final.r
+#### dens_final.r
 
 3 columns: depth (m), density (g/cm^3 ?), depth derivative of the final density profile (g/cm^4 ?)
 
 Saved in the end of the simulation.
 
-### dens_tempice_18000.r
+#### dens_tempice_18000.r
 
 3 columns: depth (m), density (g/cm^3 ?), temperature (K)
 
 Saved at in the middle of the simulation, at 18000 years BP.
 
 
-### cod_thresh.r
+#### cod_thresh.r
 
 6 columns: depth_out, depth_codo, dage_codo, temp_codo, air_conto, porvol_codo.
 
 Saved in the end of the program if some conditions are met. (needs to be further documented)
 
-### dens_thresh.r
+#### dens_thresh.r
 
 9 columns: z_time (depth of the surface ?), time, z_d0, z_d0_eps, z_drel_cyl, z_drel_spher, gamma*1.d-9, itest_drho_dz, iz_drho_dz
 
 Saved line by line during the time loop. Time evolution of the different density thresholds of the model.
 
-### heat_param.r
+#### heat_param.r
 
 4 columns : Depth (m), w_mid (Vertical speed) (m/yr ?), Conductivity (W/m/K), Heat capacity (J/kg/K) (m)
 
 Saved in the end of the simulation.
 
-### inp_temp_test.r
+#### inp_temp_test.r
 
 2 columns: depth (m), temperature (°C)
 
 Input temperature profile used for the simulation. Saved during initialization.
 
-### inp_diag.r
+#### inp_diag.r
 
 3 columns: depth (m), density (g/cm^3 ?), vertical speed w_inp (m/yr ?)
 
 Input diagnostics. Saved in the end of the simulation. rho computed from accu age and depth inputs. w_inp computed from age and depth inputs.
 
-### isot_diag.r
+#### isot_diag.r
 
 12 columns : depth_out, temp_conv, temp_lid, depth_conv, depth_lid, d15N_g, d14Ar_g, d15N_th, d40Ar_th, $(d15N_g + d15N_{th}) - (d40Ar_g + d40Ar_{th}) / 4$, dage_lid, lidieo.
 
-### isot_inert.r
+#### isot_inert.r
 
 15 columns : depth_out, depth_lid - depth_conv, dage_lid - dage_conv, d15n_g + d15n_th, d40ar_g + d40ar_th, d15n_g, d40ar_g, d15n_th, d40ar_th, (d15n_g + d15n_th) - (d40ar_g + d40ar_th)/4, (d40ar_g + d40ar_th)/4, dage_lid, iceage_out, -(iceage_out + dage_lid + dage_convo), log_rho
 
 
-### lid_thresh.r
+#### lid_thresh.r
 
 5 columns : depth_out, depth_lid, dage_lid, temp_lid, depth_conv
 
 
-### temp_ice.r
+#### temp_ice.r
 
 2 columns: depth (m), temperature at finalt time (°C)
 
 Temperature profile at the end of the simulation.
 
-### multi_site.R
+#### multi_site.R
 
 9 columns: temp_ice(iz_co), 1e3/temp_ice(iz_co), surf_accu*1.d2, drel_d0, gamma, log(1.d0/gamma), rho_surf/rho_ice(iz_co), porvol_co(nt-1), temp_ice(iz_co)
 
@@ -154,13 +154,13 @@ I don't really understand the purpose of this file.
 
 
 
-### log.r
+#### log.r
 
 2 columns : depth (m), log(rho/(rho_ice-rho))
 
 Saved in the end of the simulation.
 
-# General documentation
+## General documentation
 written by P. Martinerie
 
 - DOCUMENTS contains technical documents concerning the Bréant et al. (2017) version
