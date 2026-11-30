@@ -1,41 +1,36 @@
-dens-heat-2016-breant.f est presque identique à DENS-HEAT-STEADY/dens-heat-2016-dust.f :
-- en version paléo il n'y a pas de min/max sur la paramétrisation poussières
-- en version paléo rho_surf est fixé à 0,35 (valeur moyenne) car inconnu
-- une valeur du fichier résultat isot_inert.r a été modifiée par Anaïs Orsi
-dens-heat-2016-goujon.f - idem (sans effet poussières)
+`dens-heat-2016-breant.f` is almost identical to `DENS-HEAT-STEADY/dens-heat-2016-dust.f` :
+- in paleo versio, there is no min/max threshold on dust parametrisation
+- in paleo version, the surface density rho_surf is fixed to a cosntant value of 035 g/cm³ (average value) because unknown
+- one value of the output file `isot-inert.r` was changed by A.Orsi
 
-./dens-heat-9sit-inp-2017-breant.sh 
-permet de reproduire approximativement les résultats de la Figure S10 de Bréant et al. (version exacte du code et des fichiers d'entrée au LSCE)
-résultats dans :
-RESU-DUST
-RESU-DUST-THRESH
-RESU-GOUJON
-RESU-NODUST
+Idem for `dens-heat-2016-goujon.f` without dust effect.
 
-./plot-comp-7sites-testCa.sh trace les résultats de modèle équivalents à la
-figure S10 de Bréant et al., 2017 (supplément)
-Le dessin est dans PLOT/plot-comp-isot-inert-age-testCa.pdf
+`./dens-heat-9sit-inp-2017-breant.sh` allows approximative reproduction of Figure S10 from Bréant et al. (exact version stored at LSCE --> CMStucki very likely has it and will try to merge all this together). Results are saved in
+- `RESU-DUST`
+- `RESU-DUST-THRESH`
+- `RESU-GOUJON`
+- `RESU-NODUST`
 
-./plot-tac-edc.sh trace des diagnostics liés à la TAC
-Le dessin des dans PLOT/plot-tac-edc.pdf
+`./plot-comp-7sites-testCa.sh` plots the model outputs equivalents to Figure S10 of Bréant et al. 2017 (supplement). The figure is in`PLOT/plot-comp-isot-inert-age-testCa.pdf`
 
-./plot-test-9sites.sh trace des diagnostics divers
-Les dessins sont dans PLOT/plot-*-9sites.pdf
+`./plot-tac-edc.sh` plots the diagnostics related to TAC (total air content). The figure is in `PLOT/plot-tac-edc.pdf`
 
----------------------------------------------------
-Avec paramétrisation de l'effet d'insolation sur la TAC (version initiale)
-Voir Héloïse pour la version la plus récente avec paramétrisation ajustée etc.
-dens-heat-2016-inso-v3.f
-- changement de nom des fichiers output de fichier.r en fichier.txt
-- ajout de variables pour faire passer les paramètres liés à l'insolation dans les sous programmes
-- calcul des insolation min, max, moy temperature et accu moy du fichier input 
-- choix de critères de piégeage pour le calcul de la TAC
-- modification du critère COD dans dens_phys_param et calc_cbair (calcul TAC)
+`./plot-test-9sites.sh` plots various diagnostics. Figures are in`PLOT/plot-*-9sites.pdf`
 
-- dens-heat-9sit-inp-2017-inso.sh
-calcul sur les 9 sites en version inso et AICC2012
+## Insolation and TAC tests (H. Guilluy PhD)
 
-- dens-heat-edc-inp-2025.sh
-calcul EDC en version inso et AICC2023
+`dens-heat-2016-inso-v3.f` : with a parametrisation of the insolation effect on TAC (initial version)
 
-- plot-tac-edc.sh -> PLOT/plot-tac-edc.pdf dessin test inso et TAC
+See Héloïse Guilluy for most recent version with adjusted parametrisation etc.
+
+- change of the outputs filenames from .r to .txt
+- new variables to include insolation related parameters in subroutines
+- computation of max, min and avg insolation, avg temperature and avg accumulation from the input file
+- choice of trapping threshold for TAC computation
+- changing COD threshold in `dens_phys_param` and `calc_cbair` (TAC computation)
+
+`dens-heat-9sit-inp-2017-inso.sh` computes on 9 sites with inso and AICC2012 version
+
+`dens-heat-edc-inp-2025.sh` computation for EDC in inso and AICC2023 version
+
+`plot-tac-edc.sh` -> `PLOT/plot-tac-edc.pdf` plot test insolation and TAC
