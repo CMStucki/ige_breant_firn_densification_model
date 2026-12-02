@@ -1,4 +1,5 @@
-DENS-HEAT-PALEO/RESU/**
-log*
-multi_site*
+*.txt
 *.pdf
+*.r
+*.csv
+!depth_out_grid.r

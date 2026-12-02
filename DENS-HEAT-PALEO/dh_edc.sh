@@ -23,7 +23,7 @@ echo "Running the executable"
 2         # Convective zone choice
 0.03      # eps for Alley/Artz boundary
 0.20      # Closed/total porosity at LID
-'ldc_depth_out.r'  # Output depths for gas ages
+'depth_out_grid.r'  # Output depths for gas ages
 END
 mv input_diag.r output_edc/
 mv dens_ini.r output_edc/
