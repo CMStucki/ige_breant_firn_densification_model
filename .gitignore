@@ -3,3 +3,5 @@
 *.r
 *.csv
 !depth_out_grid.r
+output_ldc/**
+output_ldc/**
