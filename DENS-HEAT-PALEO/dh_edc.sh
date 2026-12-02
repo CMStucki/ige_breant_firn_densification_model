@@ -25,6 +25,7 @@ echo "Running the executable"
 0.20      # Closed/total porosity at LID
 'depth_out_grid.r'  # Output depths for gas ages
 END
+mkdir -p output_edc/
 mv input_diag.r output_edc/
 mv dens_ini.r output_edc/
 mv heat_param.r output_edc/
