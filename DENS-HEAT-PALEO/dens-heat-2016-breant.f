@@ -122,7 +122,7 @@
       accu_max = 0.d0
       do it = 1, nt_chrono
         read(10,*) depth_inp(it), age_inp(it), temp_inp(it),
-     -             accu_inp(it), dust_inp(it), inso_inp(it)
+     -             accu_inp(it), dust_inp(it)!, inso_inp(it)
         accu_max = max(accu_inp(it), accu_max)
       end do
       close(10)
@@ -161,12 +161,12 @@
         age_inp(it) = -age_inp(it)                          ! time going forward
         temp_inp(it) = temp_inp(it) + surf_temp + 273.15d0  ! Kelvin
         accu_inp(it) = accu_inp(it)*1.d-2                   ! m w. eq. / yr
-!!      dust_inp(it) = -dust_inp(it)                        ! nodust calculation
-!       dust_inp(it) = -1.d0                                ! nodust PM5
-!       if(dust_inp(it) .ge. 0.d0) then
-!         dust_inp(it) = max(2.0d0, dust_inp(it))           ! min dust PM5
-!         dust_inp(it) = min(dust_inp(it), 50.d0)           ! max dust PM5
-!       end if
+!        dust_inp(it) = -dust_inp(it)                        ! nodust calculation !Marie 2022 commenter les 2 lignes si on veut avec dust.
+!        dust_inp(it) = -1.d0                                ! nodust PM5
+        if(dust_inp(it) .ge. 0.d0) then
+          dust_inp(it) = max(2.0d0, dust_inp(it))           ! min dust PM5
+          dust_inp(it) = min(dust_inp(it), 50.d0)           ! max dust PM5
+        end if
         inso_inp(it) = -1.d0                                ! noinso CB
       end do
       base_temp = base_temp + 273.15d0
@@ -298,7 +298,7 @@
 ! ----------------------------------------------
 ! Define surface density - WARNING: erases input value
 !     rho_surf = 0.37d0     ! 2014
-      rho_surf = 0.35d0     ! 2016
+       !rho_surf = 0.35d0     ! 2016 (V2)
 
 ! Epsilon factor for continuity between Alley and Arzt 
 ! WARNING: erases input value
@@ -731,7 +731,7 @@
           write(11,'(f7.2, 2(x, f9.5))') depth(iz), rho(iz),
      -         (rho(iz+1)-rho(iz))/(depth(iz+1)- depth(iz))
         else
-          write(11,'(f7.2, 2(x, f9.5))') depth(iz), rho(iz),
+           write(11,'(f7.2, 2(x, f9.5))') depth(iz), rho(iz),
      -         (rho(iz)-rho(iz-1))/(depth(iz)- depth(iz-1))
         end if
       end do
@@ -868,9 +868,9 @@
 !     q_firn0 = 13.0d+4       ! Camille 2015 + Pat test
 !     a_firn0 = 3.64d+9       ! Camille 2015
 !     q_firn30 = 75.0d+3      ! Camille 2015
-!     a_firn30 = 1668.58d0    ! Camille 2015
-!     q_firn60 = 1500.0d0     ! Camille 2015
-!     a_firn60 = 4.61d-15     ! Camille 2015
+ !     a_firn30 = 1668.58d0    ! Camille 2015
+ !     q_firn60 = 1500.0d0     ! Camille 2015
+ !     a_firn60 = 4.61d-15     ! Camille 2015
 
       q_firn0 = 11.0d+4       ! Camille august 2016
       a_firn0 = 1.05d+9       ! Camille august 2016
@@ -878,18 +878,16 @@
       a_firn30 = 1400.d0      ! Camille august 2016
       q_firn60 = 15.0d+2      ! Camille august 2016
       a_firn60 = 6.00d-15     ! Camille august 2016
-!     q_firn60 = 15.0d+3      ! Camille august 2016 + new TEST C
-!     a_firn60 = 8.7187d-12   ! Camille august 2016 + new TEST C
 
 ! Dust effect (Freitag et al., 2013)  ! Test Camille 2015
 ! ----------------------------------
 ! f1, beta and dust_crit: parameters for the calculation of dust-dependent
 ! activation energies
       if(iopt_dens .ne. 2) then
-        f1 = 1.025d0      ! Herron and Langway
-        beta = 0.01d0     ! Herron and Langway
-!       f1 = 1.015d0      ! Pimienta-Barnola - Camille Test 2016
-!       beta = 0.0105d0   ! Pimienta-Barnola - Camille Test 2016
+!       f1 = 1.025d0      ! Herron and Langway
+!       beta = 0.01d0     ! Herron and Langway
+        f1 = 1.015d0      ! Pimienta-Barnola - Camille Test 2016
+        beta = 0.0105d0   ! Pimienta-Barnola - Camille Test 2016
 
       else if(iopt_dens .eq. 2) then
         f1 = 1.015d0      ! Pimienta-Barnola
