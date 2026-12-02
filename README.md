@@ -46,7 +46,7 @@ cd DENS-HEAT-PALEO/
 Run the choosen executable, for instance
 
 ```
-sh dens-heat-edc-inp-2025.sh
+sh dens-heat-edc-inp-2025_gfortran.sh
 ```
 
 or write your own one based on the examples !
@@ -57,7 +57,38 @@ The results will be saved in the `RESU` folder. If this folder already contains 
 
 This repository contain scriptsto make diagnostics plots using NCAR-graphics which is a deprecated software. We do not recommend to use it, but rather to use your favorite tool (for instance, the matplotlib library of python).
 
-The input and output files have no header to identify the different columns. A description of the different files is provided in the next section.
+The input and output files have no header to identify the different columns. A description of the different files is provided in the last section of this documentation.
+
+
+## DC-LDC comparison
+
+This branch contains the scripts required to run simulations from Stucki et al. 2026 (in prep). User guide :
+
+0. It is recommended to use a dedicated python environment for the scripts used to download input and plot the outputs. The `zenodo_get`, `numpy` and `matplotlib` python library are required. They can be installed in a dedicated python environment, for instance using [mamba](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html)
+
+```
+mamba create -n my_env python numpy zenodo_get matplotlib
+mamba activate my_env
+```
+1. Download and process the input files using
+
+```
+python download_input_files.py
+```
+
+2. Plot the input data to check everything is correct (this should reproduce Fig. A1 from Stucki et al. 2026)
+
+```
+python plot_inputs.py
+```
+
+3. Run the model for both sites (it might take a few minutes, don't worry)
+```
+sh dh_edc.sh
+sh dh_ldc.sh
+```
+
+4. Finally you can write your own python scripts to plot and analyse the model outputs !
 
 ## Description of the input and output files
 
@@ -159,28 +190,3 @@ I don't really understand the purpose of this file.
 2 columns : depth (m), log(rho/(rho_ice-rho))
 
 Saved in the end of the simulation.
-
-## General documentation
-written by P. Martinerie
-
-- DOCUMENTS contains technical documents concerning the Bréant et al. (2017) version
-
-- DENS-HEAT-STEADY contains the version of the code allowing to reproduce figure S6 of Bréant et al. (2017)
-
-See DENS-HEAT-STEADY/README.md for details
-
-- DATA-DENS contains density data used in Bréant et al. (2017) plus a few recent data (lock-in, EGRIP and LDC)
-
-- DATA-DENS-FIT contains the same density data, but smoothed with a polynomial fit
-
-- DENS-HEAT-PALEO contains a version close to the version used for paleo simulations in Bréant et al. 2017 (original version is at LSCE and in CM laptop --> I will merge them as soon as possible). See DENS-HEAT-PALEO/README.md for details.
-
-Note that the DENS-HEAT-STEADY and DENS-HEAT-PALEO codes are almost identical
-
-- HISTORIQUE contains the mono-site versions of the code collected by Patricia Martinerie and used to build the current (almost) multi-sites version.
-
-- DESSIN contains Patricia Martinerie's NCAR-graphics programme. Usage is not especially recommended, but the shell scripts allow to find precisely which data are used and how :
-    - DENS-HEAT-STEADY/dens-heat-steady-plot.sh
-    - DENS-HEAT-PALEO/plot-*.sh
-
-In these scripts, the REPONSE/* files contain the answers to the questions asked by the drawing program and hence the name of the files used.
