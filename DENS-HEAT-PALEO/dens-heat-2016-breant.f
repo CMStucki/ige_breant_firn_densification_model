@@ -8,13 +8,12 @@
 ! - Goujon, C., Barnola, J.-M., and Ritz, C.: Modeling the densification
 !   of firn including heat diffusion: application to close-off, Journal
 !   of Geophysical Research, 108, ACL10.1–ACL10.18, 2003.
+! Full description in:
+! - Bréant, C., Martinerie, P., Orsi, A., Arnaud, L., and Landais, A.:
+!   Modelling firn thickness evolution during the last deglaciation: 
+!   constraints on sensitivity to temperature and impurities, Clim. Past,
+!   13, 833–853, https://doi.org/10.5194/cp-13-833-2017, 2017. 
 ! ---------------------------------------------------------------------
-! This model version is under development at Laboratoire de Glaciologie et 
-! Geophysique de l'Environnement, France.
-! DO NOT SHARE WITH ANYBODY WITHOUT EXPLICIT PERMISSION FROM P. MARTINERIE
-! IT SHOULD BE USED ONLY FOR TESTING AND CONSIDERED AS UNPUBLISHED
-! Contact: patricia@lgge.obs.ujf-grenoble.fr
-! ----------------------------------------------------------------------
 
 ! Declarations
 ! ------------
