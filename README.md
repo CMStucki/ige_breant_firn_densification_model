@@ -1,11 +1,24 @@
 # IGE - Bréant firn densification model
 
-This is a numerical model for dry polar firn densification. It aims at simulating air trapping in the firn, and especially the lock-in-depth, $\Delta$ age, $\delta^{15}N$ of $N_2$ and similar proxies.
+This is a numerical model for dry polar firn densification. It aims at simulating air trapping in the firn, and especially the lock-in-depth, $\Delta$ age, $\delta^{15}N$ of $N_2$ and similar proxies, in the perspective of ice core studies.
 
-For scientific description of the model, see following papers
-[...]
+For a scientific description of the model, see following articles :
+ - Arnaud, L., Barnola, J.-M., and Duval, P.: Physical modeling of the
+   densification of snow/firn and ice in the upper part of polar ice
+   sheets, In: The physics of ice core records, pp. 285–305, 2000.
+ - Goujon, C., Barnola, J.-M., and Ritz, C.: Modeling the densification
+   of firn including heat diffusion: application to close-off, Journal
+   of Geophysical Research, 108, ACL10.1–ACL10.18, https://doi.org/10.1029/2002JD003319 , 2003.
+ - Bréant, C., Martinerie, P., Orsi, A., Arnaud, L., and Landais, A.:
+   Modelling firn thickness evolution during the last deglaciation: 
+   constraints on sensitivity to temperature and impurities, Clim. Past,
+   13, 833–853, https://doi.org/10.5194/cp-13-833-2017, 2017.
 
 ## Getting started
+
+Here is a general user guide of the model, with installation instructions and first steps tips. Note that this repository contains two branches. The `main` branch contains the minimalistic setup to reproduce simulations performed in Stucki et al. Lock-in Depth Variability between Dome C and Little Dome C: Insights into Low-Accumulation Firn Physics in East Antarctica. The `history` branch contains all previous versions of the model, as well as a steady state version.
+
+To reproduce the simulations of Stucki et al., follow the instructions in the "Recommended configuration" section and then go to the "Dome C - Little Dome C comparison" section.
 
 ### Recommended configuration
 
@@ -13,8 +26,7 @@ For scientific description of the model, see following papers
 
 1. Working with [VSCodium](https://vscodium.com/) (or VSCode) is highly recommended but not mandatory. Useful extensions are :
     - Modern fortran
-    - vs-code pdf (for figures and technical notes)
-    - (python or jupyter to build your own plots)
+    - Python and/or jupyter to build your own plots
 
 1. A fortran compiler is required to run the model :
 
@@ -34,35 +46,45 @@ Cloning the repository on your computer
 git clone https://github.com/CMStucki/ige_breant_firn_densification_model.git
 ```
 
+
 ### Execute the model
 
-Navigate to the directory of the desired simulaiton, for instance paleo simulation
+Navigate to the directory of the desired simulation, for instance paleo simulation (in the `main` branch, this is the only possible folder, but in the `history` one, there are several options)
 
 ```
 cd DENS-HEAT-PALEO/
 ```
 
-Run the choosen executable, for instance
+Then create or add your input data file with depth, ice age, temperature, accumulation and calcium concentration (detailed description in a further section). There is also a large amount of examples in the ` history` branch.
+
+Use a shell script to run the model, for instance
 
 ```
 sh dh_ldc.sh
 ```
 
-or write your own one based on the examples !
+to simulate firn at Little Dome C (Antarctica) or write your own one based on the examples ! This shell script compiles the fortran code, run the executable and provides all the required inputs (the input data file as well as the constants relative to the modelled site) and places output files in the specified folder.
 
 The results will be saved in an output folder specified in the shell script. If this folder already contains the results of a previous simulation, they will be overwritten. To properly save your output files, move them to another directory, or change the name of the directory that contains them.
 
 
-## DC-LDC comparison
+## Dome C - Little Dome C comparison
 
-This branch contains the scripts required to run simulations from Stucki et al. 2026 (in prep). User guide :
+Instructions to reproduce simulations performed in Stucki et al. Lock-in Depth Variability between Dome C and Little Dome C: Insights into Low-Accumulation Firn Physics in East Antarctica.
 
-0. It is recommended to use a dedicated python environment for the scripts used to download input and plot the outputs. The `zenodo_get`, `numpy` and `matplotlib` python library are required. They can be installed in a dedicated python environment, for instance using [mamba](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html)
+0. It is recommended to use a dedicated python environment for the scripts used to download input and plot the outputs. The `zenodo_get`, `numpy` and `matplotlib` python library are required. They can be installed in a dedicated python environment, for instance using [mamba](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html):
 
 ```
 mamba create -n my_env python numpy zenodo_get matplotlib
 mamba activate my_env
 ```
+
+1. Go to the `DENS-HEAT-PALEO` folder
+
+```
+cd DENS-HEAT-PALEO/
+```
+
 1. Download and process the input files using
 
 ```
@@ -75,7 +97,7 @@ python download_input_files.py
 python plot_inputs.py
 ```
 
-3. Run the model for both sites (it might take a few minutes, don't worry)
+3. Run the model for both sites (it might take a few minutes for each site, don't worry)
 ```
 sh dh_edc.sh
 sh dh_ldc.sh
