@@ -2,7 +2,7 @@ echo "Compilation"
 
 #Compilation
 # ----------
-gfortran dens-heat-2016-breant.f herron-langway-subrou.f pimienta-barnola-subrou.f #pour 3 énergies d'activation pour le firn selon la température, définies par Bréant + dust.
+gfortran ../../dens-heat-2016-breant.f ../../herron-langway-subrou.f ../../pimienta-barnola-subrou.f #pour 3 énergies d'activation pour le firn selon la température, définies par Bréant + dust.
 
 # Little Dome C
 # ------
@@ -23,7 +23,7 @@ echo "Running the executable"
 2         # Convective zone choice
 0.03      # eps for Alley/Artz boundary
 0.20      # Closed/total porosity at LID
-'depth_out_grid.r'  # Output depths for gas ages
+'../../depth_out_grid.r'  # Output depths for gas ages
 END
 mkdir -p output_ldc
 mv input_diag.r output_ldc/
